@@ -1,4 +1,15 @@
 (() => {
+  // Obfuscation deters basic harvesting; it is not an access-control mechanism.
+  const revealEmail = document.getElementById('show-contact-email');
+  revealEmail?.addEventListener('click', () => {
+    const address = [115,122,125,120,122,81,128,126,118,131,138,114,135,134,139,63,127,118,133].map(value => String.fromCharCode(value - 17)).join('');
+    const link = document.createElement('a');
+    link.className = 'mail';
+    link.href = 'mailto:' + address;
+    link.textContent = address;
+    document.getElementById('contact-email-reveal').replaceChildren(link);
+    link.focus();
+  }, { once: true });
   const form = document.getElementById('contact-form');
   if (!form) return;
   const status = document.getElementById('contact-status');
