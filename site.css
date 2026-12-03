@@ -107,3 +107,13 @@ html,body{margin:0;background:#f5f1e8;color:#292820}
 #oyv2 .clinic-appointments{margin:24px 0 30px;padding:22px 0;border-top:1px solid #d6cfc0;border-bottom:1px solid #d6cfc0}#oyv2 .clinic-appointments h3{margin:0 0 10px}#oyv2 .clinic-appointments h4{font-size:15px;margin:18px 0 8px;font-weight:600}#oyv2 .clinic-appointments p{font-size:14px;line-height:1.7;margin:8px 0}#oyv2 .clinic-appointments a{color:#535b48;text-decoration:underline;text-underline-offset:3px}#oyv2 #clinic-dates{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:7px 16px}#oyv2 #clinic-dates li{font-size:14px;padding:5px 0}#oyv2 #clinic-dates .past-clinic-date{opacity:.65}#oyv2 .clinic-appointments .clinic-note{font-size:12px;color:#6c665b}
 #oyv2 .identity-location.language-switch{display:flex;align-items:center;gap:8px;letter-spacing:.06em;white-space:nowrap;font-size:11px}#oyv2 .language-switch a{text-decoration:none;color:#756e60;padding:7px 0}#oyv2 .language-switch a[aria-current="true"]{color:#292820;font-weight:700;text-decoration:underline;text-underline-offset:4px}#oyv2 .language-switch .city-label{margin-right:5px}@media(max-width:480px){#oyv2 .language-switch .city-label{display:none}#oyv2 .identity-location.language-switch{gap:6px}}
 #oyv2 #clinic-dates{grid-template-columns:repeat(auto-fit,minmax(185px,1fr))}#oyv2 .clinic-hours{display:block;font-size:12px;color:#625d50;font-variant-numeric:tabular-nums}#oyv2 .clinic-confirm{font-weight:600;color:#535b48}
+
+/* Outpatient clinic schedule emphasis */
+#oyv2 .clinic-schedule{border:1px solid #292820;border-radius:5px;padding:15px 18px;margin:18px 0 14px}
+#oyv2 .clinic-schedule h4{margin:0 0 10px}
+#oyv2 .clinic-schedule #clinic-dates{gap:9px 18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}
+#oyv2 .clinic-schedule #clinic-dates li:not(.past-clinic-date) time{font-weight:600;color:#292820}
+#oyv2 .clinic-schedule #clinic-dates .past-clinic-date{opacity:.65}
+#oyv2 .clinic-schedule .past-clinic-date time,#oyv2 .clinic-schedule .past-clinic-date .clinic-hours{text-decoration:line-through;text-decoration-thickness:1px}
+#oyv2 .clinic-appointments .mhrs-steps{color:#535b48;line-height:1.9}
+@media(max-width:420px){#oyv2 .clinic-schedule{padding:12px 10px}#oyv2 .clinic-schedule #clinic-dates{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px}}
