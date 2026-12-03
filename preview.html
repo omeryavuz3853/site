@@ -77,25 +77,35 @@ html,body{margin:0;background:#f5f1e8;color:#292820}
 #oyv2 .profile-list a:hover{color:#535b48;text-decoration:underline}
 #oyv2 .identity>.brand[aria-current=page]{text-decoration:none}
 </style>
+<style id="identity-and-institution-refinement">
+#oyv2 .identity>.brand{left:44px;right:auto;top:24px}
+#oyv2 .identity-location{position:absolute;right:44px;top:36px;font-size:12px;color:#6e6558;letter-spacing:1.2px;text-transform:uppercase}
+#oyv2 .about-facts>.institution-row{position:relative;padding-left:90px;min-height:95px}
+#oyv2 .institution-logo{position:absolute;left:0;top:5px;width:65px;height:65px;display:grid;place-items:center;overflow:hidden}
+#oyv2 .institution-logo img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+#oyv2 .academy-institution-logo img{height:100%;width:auto;max-width:100%}
+#oyv2 .bread-panel .bread-quantity{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px}
+#oyv2 .bread-panel .bread-quantity .stepper{justify-self:end;flex:none}
+@media(max-width:800px){#oyv2 .identity>.brand{left:24px;right:auto}#oyv2 .identity-location{right:24px}}
+@media(max-width:620px){#oyv2 .identity>.brand{left:18px;right:auto;top:12px}#oyv2 .identity-location{right:18px;top:23px;font-size:10px;letter-spacing:.8px}#oyv2 .about-facts>.institution-row{padding-left:72px;min-height:85px}#oyv2 .institution-logo{width:53px;height:53px}}
+@media(max-width:360px){#oyv2 .identity>.brand{left:12px}#oyv2 .identity-location{right:12px}#oyv2 .bread-panel .bread-quantity{grid-template-columns:minmax(0,1fr) auto;gap:8px}#oyv2 .bread-panel .bread-quantity label{min-width:0;overflow-wrap:normal}}
+</style>
 </head><body>
 
 <div id="oyv2">
 <header class="top new-top"><a class="skip" href="#oy-content">İçeriğe geç</a>
-<div class="wrap identity"><a href="#about" data-page="about" class="brand" aria-label="Hakkımda"><img class="brand-monogram" src="assets/header-scalpel-ey.webp?v=20261026" alt="ÖY" width="60" height="60"></a>
-<div class="identity-main"><img class="identity-portrait" src="assets/portrait.jpg" alt="Ömer Yavuz" width="1568" height="1592"><div><p class="identity-pre">Op. Dr. · İstanbul</p><h1>Ömer Yavuz</h1><p class="identity-role">Göğüs Cerrahisi Uzmanı</p></div></div>
+<div class="wrap identity"><a href="#about" data-page="about" class="brand" aria-label="Hakkımda"><img class="brand-monogram" src="assets/header-scalpel-ey.webp?v=20261026" alt="ÖY" width="60" height="60"></a><span class="identity-location">İstanbul</span>
+<div class="identity-main"><img class="identity-portrait" src="assets/portrait.jpg" alt="Ömer Yavuz" width="1568" height="1592"><div><p class="identity-pre">Op. Dr.</p><h1>Ömer Yavuz</h1><p class="identity-role">Göğüs Cerrahisi Uzmanı</p></div></div>
 <nav class="navlinks" aria-label="Ana menü"><a href="#about" data-page="about"><span class="nav-check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8l3 3 7-7"/></svg></span>Hakkımda</a><a href="#clinical" data-page="clinical"><span class="nav-check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8l3 3 7-7"/></svg></span>Klinik</a><a href="#academic" data-page="academic"><span class="nav-check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8l3 3 7-7"/></svg></span>Akademik</a><a href="#personal" data-page="personal"><span class="nav-check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8l3 3 7-7"/></svg></span>Kişisel</a><a href="#contact" data-page="contact"><span class="nav-check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8l3 3 7-7"/></svg></span>İletişim</a></nav></div></header>
 <main id="oy-content">
 
-<section data-view="about" class="wrap page" hidden aria-label="Hakkımda"><div class="about-content"><p class="kicker">Ömer Yavuz</p><h2>Hakkımda.</h2>
+<section data-view="about" class="wrap page" hidden aria-label="Hakkımda"><div class="about-content"><h2>Hakkımda.</h2>
 <dl class="about-facts">
-<div><dt>Tıp fakültesi</dt><dd>Ankara Gülhane Askeri Tıp Fakültesi <span class="fact-meta">2009 / Ankara</span></dd></div>
-<div><dt>Uzmanlık</dt><dd>Gülhane Askeri Tıp Akademisi Haydarpaşa Eğitim ve Araştırma Hastanesi Göğüs Cerrahisi Kliniği <span class="fact-meta">2018 / İstanbul</span></dd></div>
-<div><dt>Mevcut görev yeri</dt><dd>Başakşehir Çam ve Sakura Şehir Hastanesi<span class="fact-meta">Göğüs Cerrahisi Servisi</span></dd></div>
+<div class="institution-row"><dt>Tıp fakültesi</dt><dd><span class="institution-logo"><img src="assets/gata_logo.jpg" alt="Gülhane Askeri Tıp Fakültesi amblemi" width="85" height="85"></span>Ankara Gülhane Askeri Tıp Fakültesi <span class="fact-meta">2009 / Ankara</span></dd></div>
+<div class="institution-row"><dt>Uzmanlık</dt><dd><span class="institution-logo academy-institution-logo"><img src="assets/gata-academy-v2.webp" alt="Gülhane Askeri Tıp Akademisi amblemi" width="300" height="345"></span>Gülhane Askeri Tıp Akademisi Haydarpaşa Eğitim ve Araştırma Hastanesi Göğüs Cerrahisi Kliniği <span class="fact-meta">2018 / İstanbul</span></dd></div>
+<div class="institution-row no-institution-logo"><dt>Mevcut görev yeri</dt><dd>Başakşehir Çam ve Sakura Şehir Hastanesi<span class="fact-meta">Göğüs Cerrahisi Servisi</span></dd></div>
 </dl>
-<div class="wrap education"><div class="education-copy">
-<div class="education-item"><img class="seal" src="assets/gata_logo.jpg" alt="Gülhane Askeri Tıp Fakültesi amblemi" width="85" height="85"><div><p>Fakülte</p><strong>Gülhane Askeri Tıp Fakültesi / Ankara</strong></div></div>
-<div class="education-item"><span class="academy-seal-frame"><img class="academy-seal" src="assets/gata-academy-v2.webp" alt="Gülhane Askeri Tıp Akademisi amblemi" width="300" height="345"></span><div><p>Uzmanlık</p><strong>Gülhane Askeri Tıp Akademisi Haydarpaşa Eğitim ve Araştırma Hastanesi / İstanbul</strong></div></div>
-</div></div><div class="memberships"><h3>Mesleki üyelikler</h3><ul>
+<div class="memberships"><h3>Mesleki üyelikler</h3><ul>
 <li><a href="https://www.ests.org/" target="_blank" rel="noopener noreferrer"><span>European Society of Thoracic Surgeons <span class="abbr">(ESTS)</span></span><span aria-hidden="true">↗</span></a></li>
 <li><a href="https://www.asianthoracicacademy.org/" target="_blank" rel="noopener noreferrer"><span>Asian Thoracic Academy <span class="abbr">(ATA)</span></span><span aria-hidden="true">↗</span></a></li>
 <li><a href="https://tgcd.org.tr/" target="_blank" rel="noopener noreferrer"><span>Türk Göğüs Cerrahisi Derneği <span class="abbr">(TGCD)</span></span><span aria-hidden="true">↗</span></a></li>
@@ -121,8 +131,8 @@ html,body{margin:0;background:#f5f1e8;color:#292820}
 <a class="personal-entry" href="#bread" data-page="bread"><span class="personal-symbol" aria-hidden="true"><svg viewBox="0 0 60 60"><path d="M8 35c0-13 10-21 22-21s22 8 22 21c0 8-7 12-22 12S8 43 8 35Z"/><path d="M18 28l8-8m0 13 10-10m-1 13 9-9"/></svg></span><span><h3>Ekşi mayalı ekmek</h3><p>Un, su, maya, tuz. Ekşi mayalı ekmek için küçük bir hesaplayıcı.</p><span class="personal-link">Hamurunu hesapla ↗</span></span></a>
 <a class="personal-entry" href="#chess" data-page="chess"><span class="personal-symbol knight" aria-hidden="true">♞</span><span><h3>Satranç</h3><p>Her hafta yeni bir bulmaca.</p><span class="personal-link">Haftanın bulmacasını çöz ↗</span></span></a></section>
 <section data-view="bread" class="wrap page" hidden aria-label="Ekşi mayalı ekmek"><a class="back" href="#personal" data-page="personal">← Kişisel</a><p class="kicker">Un · Su · Maya · Tuz</p><h2>Ekşi mayalı ekmek</h2><div class="tool-panel bread-panel"><p>Ne kadar ekmek yapmak istiyorsun?</p>
-<div class="tool-row"><label for="bread-weight">Tahmini somun ağırlığı (g)</label><div class="stepper"><button type="button" data-step="bread-weight:-50" aria-label="Somun ağırlığını azalt">−</button><input type="number" inputmode="numeric" id="bread-weight" min="200" max="2000" step="50" value="800"><button type="button" data-step="bread-weight:50" aria-label="Somun ağırlığını artır">+</button></div></div>
-<div class="tool-row"><label for="bread-count">Somun adedi</label><div class="stepper"><button type="button" data-step="bread-count:-1" aria-label="Somun adedini azalt">−</button><input type="number" inputmode="numeric" id="bread-count" min="1" max="20" step="1" value="1"><button type="button" data-step="bread-count:1" aria-label="Somun adedini artır">+</button></div></div>
+<div class="tool-row bread-quantity"><label for="bread-weight">Tahmini somun ağırlığı (g)</label><div class="stepper"><button type="button" data-step="bread-weight:-50" aria-label="Somun ağırlığını azalt">−</button><input type="number" inputmode="numeric" id="bread-weight" min="200" max="2000" step="50" value="800"><button type="button" data-step="bread-weight:50" aria-label="Somun ağırlığını artır">+</button></div></div>
+<div class="tool-row bread-quantity"><label for="bread-count">Somun adedi</label><div class="stepper"><button type="button" data-step="bread-count:-1" aria-label="Somun adedini azalt">−</button><input type="number" inputmode="numeric" id="bread-count" min="1" max="20" step="1" value="1"><button type="button" data-step="bread-count:1" aria-label="Somun adedini artır">+</button></div></div>
 <div class="tool-row hydration-head"><label for="bread-hyd">Hidrasyon</label><output id="bread-hyd-val" for="bread-hyd">%69</output></div>
 <div class="hydration-controls"><button type="button" data-step="bread-hyd:-1" aria-label="Hidrasyonu azalt">−</button><input type="range" id="bread-hyd" min="60" max="85" step="1" value="69"><button type="button" data-step="bread-hyd:1" aria-label="Hidrasyonu artır">+</button></div>
 <div class="hydration-note"><p id="bread-tip" role="status" aria-live="polite"></p></div>
