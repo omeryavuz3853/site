@@ -1,25 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-        <loc>https://omeryavuz.net/</loc>
-        <lastmod>2026-12-03</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>1.0</priority>
-    </url>
-    <url>
-        <loc>https://omeryavuz.net/port-catheter.html</loc>
-        <lastmod>2025-11-24</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://omeryavuz.net/contact.html</loc>
-        <lastmod>2025-11-24</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.5</priority>
-    </url>
-    <url>
-        <loc>https://omeryavuz.net/en/</loc>
-        <lastmod>2026-12-03</lastmod>
-    </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://omeryavuz.net/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/"/></url>
+  <url><loc>https://omeryavuz.net/en/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/"/></url>
+  <url><loc>https://omeryavuz.net/klinik/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/klinik/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/clinical/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/klinik/"/></url>
+  <url><loc>https://omeryavuz.net/en/clinical/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/klinik/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/clinical/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/klinik/"/></url>
+  <url><loc>https://omeryavuz.net/klinik/akciger-kanseri/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/klinik/akciger-kanseri/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/clinical/lung-cancer/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/klinik/akciger-kanseri/"/></url>
+  <url><loc>https://omeryavuz.net/en/clinical/lung-cancer/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/klinik/akciger-kanseri/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/clinical/lung-cancer/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/klinik/akciger-kanseri/"/></url>
+  <url><loc>https://omeryavuz.net/klinik/minimal-invaziv-cerrahi/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/klinik/minimal-invaziv-cerrahi/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/clinical/minimally-invasive-surgery/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/klinik/minimal-invaziv-cerrahi/"/></url>
+  <url><loc>https://omeryavuz.net/en/clinical/minimally-invasive-surgery/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/klinik/minimal-invaziv-cerrahi/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/clinical/minimally-invasive-surgery/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/klinik/minimal-invaziv-cerrahi/"/></url>
+  <url><loc>https://omeryavuz.net/klinik/mediasten/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/klinik/mediasten/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/clinical/mediastinum/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/klinik/mediasten/"/></url>
+  <url><loc>https://omeryavuz.net/en/clinical/mediastinum/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/klinik/mediasten/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/clinical/mediastinum/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/klinik/mediasten/"/></url>
+  <url><loc>https://omeryavuz.net/klinik/gogus-duvari/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/klinik/gogus-duvari/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/clinical/chest-wall/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/klinik/gogus-duvari/"/></url>
+  <url><loc>https://omeryavuz.net/en/clinical/chest-wall/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/klinik/gogus-duvari/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/clinical/chest-wall/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/klinik/gogus-duvari/"/></url>
+  <url><loc>https://omeryavuz.net/klinik/port-kateter/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/klinik/port-kateter/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/clinical/port-catheter/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/klinik/port-kateter/"/></url>
+  <url><loc>https://omeryavuz.net/en/clinical/port-catheter/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/klinik/port-kateter/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/clinical/port-catheter/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/klinik/port-kateter/"/></url>
+  <url><loc>https://omeryavuz.net/akademik/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/akademik/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/academic/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/akademik/"/></url>
+  <url><loc>https://omeryavuz.net/en/academic/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/akademik/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/academic/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/akademik/"/></url>
+  <url><loc>https://omeryavuz.net/kisisel/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/kisisel/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/personal/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/kisisel/"/></url>
+  <url><loc>https://omeryavuz.net/en/personal/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/kisisel/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/personal/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/kisisel/"/></url>
+  <url><loc>https://omeryavuz.net/kisisel/ekmek/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/kisisel/ekmek/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/personal/bread/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/kisisel/ekmek/"/></url>
+  <url><loc>https://omeryavuz.net/en/personal/bread/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/kisisel/ekmek/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/personal/bread/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/kisisel/ekmek/"/></url>
+  <url><loc>https://omeryavuz.net/kisisel/satranc/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/kisisel/satranc/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/personal/chess/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/kisisel/satranc/"/></url>
+  <url><loc>https://omeryavuz.net/en/personal/chess/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/kisisel/satranc/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/personal/chess/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/kisisel/satranc/"/></url>
+  <url><loc>https://omeryavuz.net/iletisim/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/iletisim/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/contact/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/iletisim/"/></url>
+  <url><loc>https://omeryavuz.net/en/contact/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://omeryavuz.net/iletisim/"/><xhtml:link rel="alternate" hreflang="en" href="https://omeryavuz.net/en/contact/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://omeryavuz.net/iletisim/"/></url>
+  <url><loc>https://omeryavuz.net/port-catheter.html</loc></url>
 </urlset>

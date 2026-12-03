@@ -40,8 +40,9 @@
     });
     captchaNote.textContent = '';
   };
+  const isContactPage=()=>location.hash==='#contact'||/^\/(?:iletisim|en\/contact)(?:\/index\.html|\/)?$/.test(location.pathname);
   function loadCaptcha() {
-    if (location.hash !== '#contact' || started) return;
+    if (!isContactPage() || started) return;
     started = true;
     if (!window.CONTACT_TURNSTILE_SITEKEY || !/^https:\/\/formspree\.io\/f\/[a-zA-Z0-9]+$/.test(window.CONTACT_FORM_ENDPOINT || '')) {
       captchaNote.textContent = t("Form şu anda kullanılamıyor. Lütfen e-posta ile ulaşın.", "The form is currently unavailable. Please contact me by email.");
@@ -96,7 +97,7 @@
       say('');
       form.hidden = true;
       success.hidden = false;
-      if (location.hash === '#contact') document.getElementById('success-title').focus();
+      if (isContactPage()) document.getElementById('success-title').focus();
     } catch {
       say(t("Gönderim sonucu doğrulanamadı. Yazdıklarınız korunuyor. Lütfen hemen tekrar göndermeyin; daha sonra deneyin veya e-posta ile ulaşın.", "The submission could not be confirmed. Your text has been preserved. Please avoid resubmitting immediately; try later or contact me by email."), true);
     } finally {

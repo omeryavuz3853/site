@@ -1,0 +1,1 @@
+(()=>{const y=document.getElementById('copyright-year');if(!y)return;const update=()=>{y.textContent=new Intl.DateTimeFormat('en',{year:'numeric',timeZone:'Europe/Istanbul'}).format(new Date())};update();window.addEventListener('pageshow',update);document.addEventListener('visibilitychange',()=>{if(!document.hidden)update()});setInterval(update,60000)})();
