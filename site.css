@@ -117,3 +117,16 @@ html,body{margin:0;background:#f5f1e8;color:#292820}
 #oyv2 .clinic-schedule .past-clinic-date time,#oyv2 .clinic-schedule .past-clinic-date .clinic-hours{text-decoration:line-through;text-decoration-thickness:1px}
 #oyv2 .clinic-appointments .mhrs-steps{color:#535b48;line-height:1.9}
 @media(max-width:420px){#oyv2 .clinic-schedule{padding:12px 10px}#oyv2 .clinic-schedule #clinic-dates{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px}}
+
+/* Two-month outpatient schedule */
+#oyv2 .clinic-schedule #clinic-months{display:block}
+#oyv2 .clinic-month-block+.clinic-month-block{border-top:1px solid #d6cfc0;margin-top:14px;padding-top:14px}
+#oyv2 .clinic-month-heading{font-size:15px;margin:0 0 10px;font-weight:600}
+#oyv2 .clinic-month-dates{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:9px 18px}
+#oyv2 .clinic-month-dates li{font-size:14px;padding:5px 0}
+#oyv2 .clinic-month-dates li:not(.past-clinic-date) time{font-weight:600;color:#292820}
+#oyv2 .clinic-month-dates .past-clinic-date{opacity:.65}
+#oyv2 .clinic-month-dates .past-clinic-date time,#oyv2 .clinic-month-dates .past-clinic-date .clinic-hours{text-decoration:line-through;text-decoration-thickness:1px}
+#oyv2 .clinic-month-dates .clinic-hours{display:block;font-size:12px;color:#625d50;font-variant-numeric:tabular-nums}
+#oyv2 header.top .identity .identity-main.identity-wordmark h1{font-family:'Cormorant Garamond',Georgia,serif!important;font-weight:400!important;font-style:normal!important;font-synthesis:none!important}
+@media(max-width:420px){#oyv2 .clinic-month-dates{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px}}
