@@ -30,3 +30,72 @@
 #oyv2 .faq-search [role=status]{font-size:13px;color:#625d50;margin:6px 0 0}
 #oyv2 .faq-page [hidden]{display:none!important}
 @media(max-width:650px){#oyv2 .faq-brand-title{font-size:clamp(34px,9.5vw,54px)}#oyv2 .faq-grid{grid-template-columns:1fr;gap:18px}#oyv2 .faq-toc,#oyv2 .faq-examples{padding:16px}#oyv2 .faq-page .faq-answer p{font-size:16px}}
+
+/* Patient reader: compact topic cards and progressive one-question navigation. */
+#oyv2 .faq-page{
+  --faq-ink:#292820;--faq-muted:#625d50;--faq-border:#d7d3c9;--faq-soft:#f7f6f1;--faq-accent:#4c594b;
+}
+#oyv2 .faq-page .lead{margin-bottom:18px}
+#oyv2 .faq-page .faq-hub-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;margin:0 0 24px}
+#oyv2 .faq-hub-count{font-size:14px;color:var(--faq-muted)}
+#oyv2 .faq-page .faq-topic-heading{font:500 27px/1.25 'Cormorant Garamond',Georgia,serif;color:var(--faq-ink);letter-spacing:0;margin:0 0 14px}
+#oyv2 .faq-page .faq-grid{align-items:start;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+#oyv2 .faq-grid .faq-category{border:1px solid var(--faq-border);border-radius:9px;overflow:hidden;background:#fff;padding:0;min-width:0}
+#oyv2 .faq-page .faq-category h2{font-size:24px;line-height:1.2;margin:0}
+#oyv2 .faq-page .faq-topic-link{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:90px;padding:17px 18px;color:var(--faq-ink);text-decoration:none}
+#oyv2 .faq-page .faq-topic-link:hover{background:var(--faq-soft)}
+#oyv2 .faq-page .faq-topic-link small{display:block;font:400 13px/1.5 'Manrope',Arial,sans-serif;color:var(--faq-muted);margin-top:6px}
+#oyv2 .faq-topic-arrow{font:400 23px/1 system-ui,sans-serif;flex:none;color:var(--faq-accent)}
+#oyv2 .faq-category-list{border-top:1px solid var(--faq-border)}
+#oyv2 .faq-page summary{cursor:pointer;font:500 14px/1.5 'Manrope',Arial,sans-serif;color:var(--faq-ink);padding:12px 16px;min-height:44px}
+#oyv2 .faq-page summary:hover{background:var(--faq-soft)}
+#oyv2 .faq-category-list:not([open]) .faq-list-close,#oyv2 .faq-category-list[open] .faq-list-open{display:none}
+#oyv2 .faq-page .faq-category-list ul{padding:4px 18px 14px 34px;margin:0}
+#oyv2 .faq-page .faq-category-list li{margin-bottom:4px}
+#oyv2 .faq-page .faq-category-list li a{display:block;padding:8px 0;line-height:1.55}
+#oyv2 .faq-reader{max-width:760px;scroll-margin-top:14px}
+#oyv2 .faq-reader-top{margin-bottom:18px}
+#oyv2 .faq-position{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px;color:var(--faq-muted);margin-bottom:7px}
+#oyv2 .faq-position strong{font-weight:600;color:var(--faq-ink);font-variant-numeric:tabular-nums}
+#oyv2 .faq-progress{display:block;width:100%;height:6px;appearance:none;border:0;border-radius:50px;background:#e4e2d9;color:var(--faq-accent);accent-color:var(--faq-accent);overflow:hidden}
+#oyv2 .faq-progress::-webkit-progress-bar{background:#e4e2d9}
+#oyv2 .faq-progress::-webkit-progress-value{background:var(--faq-accent);border-radius:50px}
+#oyv2 .faq-progress::-moz-progress-bar{background:var(--faq-accent);border-radius:50px}
+#oyv2 .faq-reader-tools{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+#oyv2 .faq-toc.faq-toc-compact{flex:1;min-width:0;margin:0;padding:0;border:1px solid var(--faq-border);border-radius:7px;background:#fff}
+#oyv2 .faq-toc-compact[open]{flex-basis:100%}
+#oyv2 .faq-toc-compact ul{padding:0 16px 10px 32px;margin:0}
+#oyv2 .faq-toc-compact li a{display:block;padding:6px 0}
+#oyv2 .faq-toc-compact a[aria-current=location]{font-weight:600;color:var(--faq-accent)}
+#oyv2 .faq-mode{font-size:14px;line-height:1.5;color:var(--faq-accent);background:var(--faq-soft);border:1px solid var(--faq-border);border-radius:7px;padding:11px 14px;min-height:44px;text-align:left}
+#oyv2 .faq-mode:hover{background:#eeede5}
+#oyv2 .faq-reader .faq-answer{padding:clamp(18px,4vw,32px);border:1px solid var(--faq-border);border-radius:9px;margin:0 0 16px;background:var(--faq-soft);scroll-margin-top:16px;overflow-wrap:anywhere}
+#oyv2 .faq-reader .faq-answer h2{font-size:clamp(26px,4vw,34px);line-height:1.2;margin:0 0 14px}
+#oyv2 .faq-reader .faq-answer p{line-height:1.75;font-size:17px;margin-bottom:12px}
+#oyv2 .faq-reader .faq-answer .faq-source{margin-top:16px;margin-bottom:0}
+#oyv2 .faq-reader-nav,#oyv2 .faq-topic-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 20px}
+#oyv2 .faq-page .faq-button{display:inline-flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 15px;min-height:48px;font:500 15px/1.4 'Manrope',Arial,sans-serif;text-decoration:none;border:1px solid var(--faq-border);border-radius:7px;overflow-wrap:anywhere}
+#oyv2 .faq-page .faq-button span{min-width:0}
+#oyv2 .faq-page .faq-button strong{display:block;font-size:15px;font-weight:600}
+#oyv2 .faq-page .faq-button small{display:block;font-size:12px;line-height:1.45;margin:5px 0 0;opacity:.95}
+#oyv2 .faq-page .faq-primary{background:var(--faq-accent);border-color:var(--faq-accent);color:#fff}
+#oyv2 .faq-page .faq-primary:hover{background:#394638;border-color:#394638}
+#oyv2 .faq-page .faq-secondary{background:#fff;color:var(--faq-ink)}
+#oyv2 .faq-page .faq-secondary:hover{background:var(--faq-soft)}
+#oyv2 .faq-related-compact{border-top:1px solid var(--faq-border);border-bottom:1px solid var(--faq-border);margin:20px 0 0}
+#oyv2 .faq-related-compact ul{padding:0 16px 12px 32px}
+#oyv2 .faq-reader .faq-answer h2:focus{outline:none}
+#oyv2 .faq-page :focus-visible{outline:2px solid var(--faq-accent);outline-offset:3px}
+@media(max-width:650px){
+  #oyv2 .faq-page .faq-grid{grid-template-columns:1fr;gap:10px}
+  #oyv2 .faq-page .faq-topic-link{min-height:76px;padding:14px 16px}
+  #oyv2 .faq-reader-tools{gap:8px}
+  #oyv2 .faq-reader .faq-answer p{font-size:16px}
+  #oyv2 .faq-reader .faq-button{padding:12px 10px;gap:7px}
+  #oyv2 .faq-reader .faq-button strong{font-size:14px}
+  #oyv2 .faq-reader-nav .faq-button[data-cross-topic=false] small{display:none}
+}
+@media(max-width:360px){
+  #oyv2 .faq-reader-tools{display:grid;grid-template-columns:1fr}
+  #oyv2 .faq-mode{width:100%}
+}
