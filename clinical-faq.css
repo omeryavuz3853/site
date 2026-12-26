@@ -64,3 +64,16 @@
   #oyv2 .clinical-faq-arrow {width:36px;height:36px;font-size:19px;}
 }
 @media(prefers-reduced-motion:reduce){#oyv2 .clinical-faq-feature{transition:none;}}
+
+@media (prefers-color-scheme: dark) {
+  #oyv2 .clinical-faq-feature {
+    background:#343f2e;border-color:#76856b;color:var(--oy-ink);
+  }
+  #oyv2 .clinical-faq-feature:hover { background:#414e38;border-color:#a2b290; }
+  #oyv2 .clinical-faq-feature:focus-visible { outline-color:var(--oy-accent); }
+  #oyv2 .clinical-faq-feature h3 { color:var(--oy-ink)!important; }
+  #oyv2 .clinical-faq-feature .clinical-faq-count,
+  #oyv2 .clinical-faq-feature .clinical-faq-description { color:var(--oy-secondary); }
+  #oyv2 .clinical-faq-action,#oyv2 .clinical-faq-arrow { color:var(--oy-accent); }
+  #oyv2 .clinical-faq-arrow { border-color:#89967e; }
+}

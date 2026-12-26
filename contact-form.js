@@ -33,7 +33,7 @@
   window.oyContactCaptchaReady = () => {
     widget = window.turnstile.render('#contact-captcha', {
       sitekey: window.CONTACT_TURNSTILE_SITEKEY,
-      theme: 'light', size: 'flexible', language: en ? 'en' : 'tr', appearance: 'always',
+      theme: 'auto', size: 'flexible', language: en ? 'en' : 'tr', appearance: 'always',
       callback: value => { token = value; submit.disabled = busy; captchaNote.textContent = ''; },
       'expired-callback': () => { token = ''; submit.disabled = true; captchaNote.textContent = t("Doğrulamanın süresi doldu. Lütfen yeniden doğrulayın.", "Verification expired. Please verify again."); },
       'error-callback': () => { token = ''; submit.disabled = true; captchaNote.textContent = t("Doğrulama yüklenemedi. Sayfayı yenileyebilir veya e-posta ile ulaşabilirsiniz.", "Verification could not load. Refresh the page or contact me by email."); }

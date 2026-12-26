@@ -18,3 +18,29 @@
 #oyv2 .success-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:32px;font-size:14px}
 #oyv2 #new-message{background:transparent;color:#111c25;border:1px solid #adb7bf;border-radius:4px;padding:13px 22px}
 @media(max-width:620px){#oyv2 .contact-success{padding:20px 0}#oyv2 .contact-success h3{font-size:38px}}
+
+@media (prefers-color-scheme: dark) {
+  #oyv2 #contact-form label,#oyv2 .verification-label,#oyv2 .contact-success p {
+    color:var(--oy-secondary);
+  }
+  #oyv2 #contact-form input,#oyv2 #contact-form textarea {
+    background:var(--oy-field);border-color:var(--oy-border);color:var(--oy-ink);
+  }
+  #oyv2 #contact-form input:focus,#oyv2 #contact-form textarea:focus {
+    border-color:var(--oy-accent);box-shadow:0 0 0 3px #b6c5a22b;
+  }
+  #oyv2 #contact-submit,#oyv2 .success-home {
+    background:var(--oy-accent-bg);color:var(--oy-button-ink);
+  }
+  #oyv2 #contact-submit:hover:not(:disabled),#oyv2 .success-home:hover {
+    background:var(--oy-accent-hover);
+  }
+  #oyv2 #contact-status[data-error=true] { color:var(--oy-error); }
+  #oyv2 .success-mark,#oyv2 #new-message {
+    color:var(--oy-ink);border-color:var(--oy-border);
+  }
+  #oyv2 #contact-email-reveal img {
+    filter:invert(.86) hue-rotate(180deg);
+    border-radius:3px;
+  }
+}

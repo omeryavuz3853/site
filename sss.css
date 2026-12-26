@@ -99,3 +99,44 @@
   #oyv2 .faq-reader-tools{display:grid;grid-template-columns:1fr}
   #oyv2 .faq-mode{width:100%}
 }
+
+/* Match the device-adaptive site palette, including the progressive reader. */
+@media (prefers-color-scheme: dark) {
+  #oyv2 .faq-page {
+    --faq-ink:var(--oy-ink);
+    --faq-muted:var(--oy-muted);
+    --faq-border:var(--oy-line);
+    --faq-soft:var(--oy-surface);
+    --faq-accent:var(--oy-accent);
+  }
+  #oyv2 .faq-brand-title,#oyv2 .faq-page .faq-title { color:var(--oy-ink); }
+  #oyv2 .faq-crumb,#oyv2 .faq-reviewed,#oyv2 .faq-note,
+  #oyv2 .faq-search [role=status] { color:var(--oy-muted); }
+  #oyv2 .faq-reviewed,#oyv2 .faq-note,#oyv2 .faq-examples,
+  #oyv2 .faq-answer,#oyv2 .faq-grid .faq-category { border-color:var(--faq-border); }
+  #oyv2 .faq-page .faq-category h2,#oyv2 .faq-page .faq-toc h2,
+  #oyv2 .faq-page .faq-related h2,#oyv2 .faq-page .faq-examples h2,
+  #oyv2 .faq-page .faq-answer h2 {
+    color:var(--faq-ink)!important;
+    -webkit-text-fill-color:var(--faq-ink)!important;
+  }
+  #oyv2 .faq-page .faq-answer p,#oyv2 .faq-examples p { color:var(--oy-secondary); }
+  #oyv2 .faq-page .faq-source { color:var(--faq-muted)!important; }
+  #oyv2 .faq-toc,#oyv2 .faq-grid .faq-category,#oyv2 .faq-toc.faq-toc-compact,
+  #oyv2 .faq-page .faq-secondary { background:var(--oy-field); }
+  #oyv2 .faq-page .faq-topic-link:hover,#oyv2 .faq-page summary:hover,
+  #oyv2 .faq-page .faq-secondary:hover,#oyv2 .faq-mode:hover { background:var(--oy-soft); }
+  #oyv2 .faq-search input {
+    background:var(--oy-field);border-color:var(--oy-border);color:var(--faq-ink);
+  }
+  #oyv2 .faq-progress,#oyv2 .faq-progress::-webkit-progress-bar { background:var(--oy-line); }
+  #oyv2 .faq-page .faq-primary {
+    background:var(--oy-accent-bg);border-color:var(--oy-border);color:var(--oy-button-ink);
+  }
+  #oyv2 .faq-page .faq-primary:hover {
+    background:var(--oy-accent-hover);border-color:var(--oy-accent);
+  }
+  #oyv2 .faq-page .faq-button,#oyv2 .faq-mode,#oyv2 .faq-toc.faq-toc-compact {
+    border-color:var(--oy-border);
+  }
+}
