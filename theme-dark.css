@@ -69,7 +69,7 @@
   }
   #oyv2 .brand-monogram { filter:brightness(0) invert(.84); opacity:.84; }
   #oyv2 .institution-logo,#oyv2 .academy-seal-frame {
-    background:#c9c5b7; border-radius:4px;
+    background:transparent;
   }
   #oyv2 .institution-logo img,#oyv2 .education img {
     mix-blend-mode:normal; filter:saturate(.82) brightness(.92);
