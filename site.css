@@ -130,123 +130,51 @@ html,body{margin:0;background:#f5f1e8;color:#292820}
 #oyv2 header.top .identity .identity-main.identity-wordmark .identity-name,#oyv2 header.top .identity .identity-main.identity-wordmark h1{font-family:'Cormorant Garamond',Georgia,serif!important;font-weight:400!important;font-style:normal!important;font-synthesis:none!important}
 @media(max-width:420px){#oyv2 .clinic-month-dates{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px}}
 
-/* Device-adaptive dark palette. Light colors and page layout remain unchanged. */
-@media (prefers-color-scheme: dark) {
-  :root { color-scheme: dark; }
-  html,body { background:#1c1e1b; color:#dedbd0; }
-  #oyv2 {
-    --oy-paper:#1c1e1b;
-    --oy-ink:#dedbd0;
-    --oy-muted:#b4b0a3;
-    --oy-line:#44483f;
-    --oy-red:#b6c5a2;
-    --oy-surface:#242820;
-    --oy-field:#252823;
-    --oy-soft:#30352c;
-    --oy-border:#71786a;
-    --oy-accent:#b6c5a2;
-    --oy-accent-bg:#414f39;
-    --oy-accent-hover:#506044;
-    --oy-button-ink:#eeede5;
-    --oy-secondary:#c6c2b5;
-    --oy-warm:#d1b496;
-    --oy-error:#f0a7aa;
-    color-scheme:dark;
-    background:var(--oy-paper);
-    color:var(--oy-ink);
-  }
-  #oyv2 .new-top,#oyv2 .page,#oyv2 .footer {
-    background:var(--oy-paper);
-  }
-  #oyv2 .new-top,#oyv2 .identity .identity-name,#oyv2 .identity h1,
-  #oyv2 .identity-wordmark .identity-name,#oyv2 .identity-wordmark h1,
-  #oyv2 .navlinks a:hover,#oyv2 .navlinks a[aria-current=page],
-  #oyv2 .language-switch a[aria-current="true"],
-  #oyv2 .about-facts dd,#oyv2 .memberships h3,#oyv2 .memberships a,
-  #oyv2 .academic-layout h3,#oyv2 .publication h4,#oyv2 .article-copy h3,
-  #oyv2 .profile-list a,#oyv2 .gateway h2,
-  #oyv2 .clinic-schedule #clinic-dates li:not(.past-clinic-date) time,
-  #oyv2 .clinic-month-dates li:not(.past-clinic-date) time { color:var(--oy-ink); }
-  #oyv2 .page h1.page-title,#oyv2 .page h2,#oyv2 .about-content h2,
-  #oyv2 .page .about-content h2 {
-    color:var(--oy-ink)!important;
-    -webkit-text-fill-color:var(--oy-ink)!important;
-  }
-  #oyv2 .identity-pre,#oyv2 .identity-location,#oyv2 .fact-meta,
-  #oyv2 .memberships .abbr,#oyv2 .publication-meta,#oyv2 .footer,#oyv2 .back,
-  #oyv2 .tool-fine,#oyv2 .profile-list li,#oyv2 .profile-list a span,
-  #oyv2 .profile-list a .profile-arrow,#oyv2 .footer .inactive,
-  #oyv2 .clinic-hours,#oyv2 .clinic-month-dates .clinic-hours,
-  #oyv2 .clinic-appointments .clinic-note { color:var(--oy-muted); }
-  #oyv2 .identity-role,#oyv2 .identity-wordmark .identity-role,#oyv2 .navlinks a,
-  #oyv2 .language-switch a,#oyv2 .page .lead,#oyv2 .lead,
-  #oyv2 .publication-summary,#oyv2 .article-copy p,#oyv2 .clinical-row p,
-  #oyv2 .contact-details p,#oyv2 .contact-details .reply-note,#oyv2 .form-note,
-  #oyv2 .muted-copy,#oyv2 .bio-grid p,#oyv2 .gateway p,#oyv2 .patient-entry p,
-  #oyv2 .education p,#oyv2 .education strong,#oyv2 .education .alumni,
-  #oyv2 .footer .footer-license,#oyv2 .personal-entry p,
-  #oyv2 .tool-panel>p:first-child,#oyv2 .tool-row label,#oyv2 .ingredients dt,
-  #oyv2 label { color:var(--oy-secondary); }
-  #oyv2 .kicker,#oyv2 .about-content .kicker,#oyv2 .timeline time,
-  #oyv2 .about-facts dt,#oyv2 .memberships a>span:last-child,
-  #oyv2 .gateway small,#oyv2 #bread-tip { color:var(--oy-warm); }
-  #oyv2 .publication-link,#oyv2 .smalllink,#oyv2 .personal-link,
-  #oyv2 .profile-list a:hover,#oyv2 .memberships a:hover,
-  #oyv2 .clinical-row:hover h3,#oyv2 .textlink:hover,#oyv2 .gateway:hover h2,
-  #oyv2 .clinic-appointments a,#oyv2 .clinic-appointments .mhrs-steps,
-  #oyv2 .clinic-confirm,#oyv2 #bread-hyd-val,#oyv2 .ingredients .yield dd,
-  #oyv2 #chess-turn,#oyv2 #chess-rating,#oyv2 #chess-status,
-  #oyv2 .email-reveal,#oyv2 .email-reveal:hover,#oyv2 .bread-modes button {
-    color:var(--oy-accent);
-  }
-  #oyv2 .brand-monogram { filter:brightness(0) invert(.84); opacity:.84; }
-  #oyv2 .institution-logo,#oyv2 .academy-seal-frame {
-    background:#c9c5b7; border-radius:4px;
-  }
-  #oyv2 .institution-logo img,#oyv2 .education img {
-    mix-blend-mode:normal; filter:saturate(.82) brightness(.92);
-  }
-  #oyv2 .profile-list .profile-logo { background:#dddacf; border-radius:3px; }
-  #oyv2 .footer-license img { opacity:.85; }
-  #oyv2 .nav-check,#oyv2 .gateway,#oyv2 .textlink,#oyv2 .email-reveal,
-  #oyv2 .email-reveal:hover,#oyv2 .clinic-schedule { border-color:var(--oy-border); }
-  #oyv2 [aria-current=page] .nav-check {
-    background:var(--oy-accent-bg);border-color:var(--oy-accent);
-  }
-  #oyv2 .clinic-appointments,#oyv2 .clinic-month-block+.clinic-month-block {
-    border-color:var(--oy-line);
-  }
-  #oyv2 .clinic-schedule #clinic-dates .past-clinic-date,
-  #oyv2 .clinic-month-dates .past-clinic-date { opacity:.85; color:var(--oy-muted); }
-  #oyv2 input,#oyv2 select,#oyv2 textarea {
-    background:var(--oy-field);border-color:var(--oy-border);color:var(--oy-ink);
-    accent-color:var(--oy-accent);
-  }
-  #oyv2 input::placeholder,#oyv2 textarea::placeholder {
-    color:var(--oy-muted);opacity:1;
-  }
-  #oyv2 .send,#oyv2 .bread-modes button[aria-pressed=true] {
-    background:var(--oy-accent-bg);color:var(--oy-button-ink);
-  }
-  #oyv2 .send:hover { background:var(--oy-accent-hover); }
-  #oyv2 .form-status { color:var(--oy-error); }
-  #oyv2 .personal-symbol { background:var(--oy-soft);color:var(--oy-accent); }
-  #oyv2 .tool-panel { background:var(--oy-surface); }
-  #oyv2 .stepper button,#oyv2 .hydration-controls button,#oyv2 .tool-button,
-  #oyv2 .bread-modes,#oyv2 .bread-modes button+button {
-    color:var(--oy-ink);border-color:var(--oy-border);
-  }
-  #oyv2 .tool-button:hover,#oyv2 .stepper button:hover,
-  #oyv2 .hydration-controls button:hover { background:var(--oy-soft); }
-  #oyv2 #bread-hyd { accent-color:var(--oy-accent); }
-  #oyv2 .chess-board .light { background:#b4ad99; }
-  #oyv2 .chess-board .dark { background:#77836a; }
-  #oyv2 .chess-board .black-piece { color:#171a15; }
-  #oyv2 .square-coord { color:#242820; }
-  #oyv2 a:focus-visible,#oyv2 button:focus-visible,#oyv2 summary:focus-visible,
-  #oyv2 input:focus-visible,#oyv2 select:focus-visible,#oyv2 textarea:focus-visible,
-  #oyv2 .email-reveal:focus-visible,#oyv2 .bread-modes button:focus-visible {
-    outline-color:var(--oy-accent);
-  }
-  #oyv2 .skip:focus { background:var(--oy-surface);color:var(--oy-ink); }
+/* Theme selector beside the language switch. */
+#oyv2 .theme-switch {
+  position:relative;display:inline-flex;align-items:center;flex:none;
+  margin-left:2px;padding-left:7px;border-left:1px solid var(--oy-line);
+  letter-spacing:normal;text-transform:none;
+}
+#oyv2 .theme-trigger {
+  display:grid;place-items:center;background:none;border:0;padding:0;
+  width:34px;height:38px;border-radius:5px;
+  color:var(--oy-ink);line-height:1;cursor:pointer;
+}
+#oyv2 .theme-trigger:hover,#oyv2 .theme-trigger[aria-expanded=true] {
+  background:var(--oy-soft,#e4ddcf);
+}
+#oyv2 .theme-trigger svg,#oyv2 .theme-choice svg {
+  width:18px;height:18px;fill:none;stroke:currentColor;
+  stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;
+  flex:none;
+}
+#oyv2 .theme-menu {
+  position:absolute;top:calc(100% + 5px);right:0;z-index:20;
+  display:grid;min-width:158px;padding:5px;
+  background:var(--oy-surface,#f8f4eb);color:var(--oy-ink);
+  border:1px solid var(--oy-border,var(--oy-line));border-radius:7px;
+  box-shadow:0 8px 24px #0003;font:14px/1.5 'Manrope',Arial,sans-serif;
+}
+#oyv2 .theme-choice {
+  display:flex;align-items:center;gap:9px;min-height:44px;
+  padding:7px 10px;width:100%;border:0;border-radius:4px;
+  text-align:left;background:none;color:var(--oy-ink);
+  white-space:nowrap;cursor:pointer;
+}
+#oyv2 .theme-choice:hover,#oyv2 .theme-choice[aria-pressed=true] {
+  background:var(--oy-soft,#e4ddcf);
+}
+#oyv2 .theme-choice[aria-pressed=true] { font-weight:600; }
+#oyv2 .theme-choice .theme-label { flex:1; }
+#oyv2 .theme-choice .theme-check { visibility:hidden;width:16px;height:16px; }
+#oyv2 .theme-choice[aria-pressed=true] .theme-check { visibility:visible; }
+@media(max-width:620px){
+  #oyv2 .identity-location.language-switch{top:17px;gap:5px}
+  #oyv2 .theme-switch{margin-left:0;padding-left:4px}
+  #oyv2 .theme-trigger{width:34px;height:40px}
+}
+@media(max-width:360px){
+  #oyv2 .theme-switch{padding-left:2px}
+  #oyv2 .theme-trigger{width:30px}
 }

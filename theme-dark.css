@@ -1,0 +1,197 @@
+/* Site-wide dark palette. Loaded according to the saved or system preference. */
+/* site.css */
+:root { color-scheme: dark; }
+  html,body { background:#1c1e1b; color:#dedbd0; }
+  #oyv2 {
+    --oy-paper:#1c1e1b;
+    --oy-ink:#dedbd0;
+    --oy-muted:#b4b0a3;
+    --oy-line:#44483f;
+    --oy-red:#b6c5a2;
+    --oy-surface:#242820;
+    --oy-field:#252823;
+    --oy-soft:#30352c;
+    --oy-border:#71786a;
+    --oy-accent:#b6c5a2;
+    --oy-accent-bg:#414f39;
+    --oy-accent-hover:#506044;
+    --oy-button-ink:#eeede5;
+    --oy-secondary:#c6c2b5;
+    --oy-warm:#d1b496;
+    --oy-error:#f0a7aa;
+    color-scheme:dark;
+    background:var(--oy-paper);
+    color:var(--oy-ink);
+  }
+  #oyv2 .new-top,#oyv2 .page,#oyv2 .footer {
+    background:var(--oy-paper);
+  }
+  #oyv2 .new-top,#oyv2 .identity .identity-name,#oyv2 .identity h1,
+  #oyv2 .identity-wordmark .identity-name,#oyv2 .identity-wordmark h1,
+  #oyv2 .navlinks a:hover,#oyv2 .navlinks a[aria-current=page],
+  #oyv2 .language-switch a[aria-current="true"],
+  #oyv2 .about-facts dd,#oyv2 .memberships h3,#oyv2 .memberships a,
+  #oyv2 .academic-layout h3,#oyv2 .publication h4,#oyv2 .article-copy h3,
+  #oyv2 .profile-list a,#oyv2 .gateway h2,
+  #oyv2 .clinic-schedule #clinic-dates li:not(.past-clinic-date) time,
+  #oyv2 .clinic-month-dates li:not(.past-clinic-date) time { color:var(--oy-ink); }
+  #oyv2 .page h1.page-title,#oyv2 .page h2,#oyv2 .about-content h2,
+  #oyv2 .page .about-content h2 {
+    color:var(--oy-ink)!important;
+    -webkit-text-fill-color:var(--oy-ink)!important;
+  }
+  #oyv2 .identity-pre,#oyv2 .identity-location,#oyv2 .fact-meta,
+  #oyv2 .memberships .abbr,#oyv2 .publication-meta,#oyv2 .footer,#oyv2 .back,
+  #oyv2 .tool-fine,#oyv2 .profile-list li,#oyv2 .profile-list a span,
+  #oyv2 .profile-list a .profile-arrow,#oyv2 .footer .inactive,
+  #oyv2 .clinic-hours,#oyv2 .clinic-month-dates .clinic-hours,
+  #oyv2 .clinic-appointments .clinic-note { color:var(--oy-muted); }
+  #oyv2 .identity-role,#oyv2 .identity-wordmark .identity-role,#oyv2 .navlinks a,
+  #oyv2 .language-switch a,#oyv2 .page .lead,#oyv2 .lead,
+  #oyv2 .publication-summary,#oyv2 .article-copy p,#oyv2 .clinical-row p,
+  #oyv2 .contact-details p,#oyv2 .contact-details .reply-note,#oyv2 .form-note,
+  #oyv2 .muted-copy,#oyv2 .bio-grid p,#oyv2 .gateway p,#oyv2 .patient-entry p,
+  #oyv2 .education p,#oyv2 .education strong,#oyv2 .education .alumni,
+  #oyv2 .footer .footer-license,#oyv2 .personal-entry p,
+  #oyv2 .tool-panel>p:first-child,#oyv2 .tool-row label,#oyv2 .ingredients dt,
+  #oyv2 label { color:var(--oy-secondary); }
+  #oyv2 .kicker,#oyv2 .about-content .kicker,#oyv2 .timeline time,
+  #oyv2 .about-facts dt,#oyv2 .memberships a>span:last-child,
+  #oyv2 .gateway small,#oyv2 #bread-tip { color:var(--oy-warm); }
+  #oyv2 .publication-link,#oyv2 .smalllink,#oyv2 .personal-link,
+  #oyv2 .profile-list a:hover,#oyv2 .memberships a:hover,
+  #oyv2 .clinical-row:hover h3,#oyv2 .textlink:hover,#oyv2 .gateway:hover h2,
+  #oyv2 .clinic-appointments a,#oyv2 .clinic-appointments .mhrs-steps,
+  #oyv2 .clinic-confirm,#oyv2 #bread-hyd-val,#oyv2 .ingredients .yield dd,
+  #oyv2 #chess-turn,#oyv2 #chess-rating,#oyv2 #chess-status,
+  #oyv2 .email-reveal,#oyv2 .email-reveal:hover,#oyv2 .bread-modes button {
+    color:var(--oy-accent);
+  }
+  #oyv2 .brand-monogram { filter:brightness(0) invert(.84); opacity:.84; }
+  #oyv2 .institution-logo,#oyv2 .academy-seal-frame {
+    background:#c9c5b7; border-radius:4px;
+  }
+  #oyv2 .institution-logo img,#oyv2 .education img {
+    mix-blend-mode:normal; filter:saturate(.82) brightness(.92);
+  }
+  #oyv2 .profile-list .profile-logo { background:#dddacf; border-radius:3px; }
+  #oyv2 .footer-license img { opacity:.85; }
+  #oyv2 .nav-check,#oyv2 .gateway,#oyv2 .textlink,#oyv2 .email-reveal,
+  #oyv2 .email-reveal:hover,#oyv2 .clinic-schedule { border-color:var(--oy-border); }
+  #oyv2 [aria-current=page] .nav-check {
+    background:var(--oy-accent-bg);border-color:var(--oy-accent);
+  }
+  #oyv2 .clinic-appointments,#oyv2 .clinic-month-block+.clinic-month-block {
+    border-color:var(--oy-line);
+  }
+  #oyv2 .clinic-schedule #clinic-dates .past-clinic-date,
+  #oyv2 .clinic-month-dates .past-clinic-date { opacity:.85; color:var(--oy-muted); }
+  #oyv2 input,#oyv2 select,#oyv2 textarea {
+    background:var(--oy-field);border-color:var(--oy-border);color:var(--oy-ink);
+    accent-color:var(--oy-accent);
+  }
+  #oyv2 input::placeholder,#oyv2 textarea::placeholder {
+    color:var(--oy-muted);opacity:1;
+  }
+  #oyv2 .send,#oyv2 .bread-modes button[aria-pressed=true] {
+    background:var(--oy-accent-bg);color:var(--oy-button-ink);
+  }
+  #oyv2 .send:hover { background:var(--oy-accent-hover); }
+  #oyv2 .form-status { color:var(--oy-error); }
+  #oyv2 .personal-symbol { background:var(--oy-soft);color:var(--oy-accent); }
+  #oyv2 .tool-panel { background:var(--oy-surface); }
+  #oyv2 .stepper button,#oyv2 .hydration-controls button,#oyv2 .tool-button,
+  #oyv2 .bread-modes,#oyv2 .bread-modes button+button {
+    color:var(--oy-ink);border-color:var(--oy-border);
+  }
+  #oyv2 .tool-button:hover,#oyv2 .stepper button:hover,
+  #oyv2 .hydration-controls button:hover { background:var(--oy-soft); }
+  #oyv2 #bread-hyd { accent-color:var(--oy-accent); }
+  #oyv2 .chess-board .light { background:#b4ad99; }
+  #oyv2 .chess-board .dark { background:#77836a; }
+  #oyv2 .chess-board .black-piece { color:#171a15; }
+  #oyv2 .square-coord { color:#242820; }
+  #oyv2 a:focus-visible,#oyv2 button:focus-visible,#oyv2 summary:focus-visible,
+  #oyv2 input:focus-visible,#oyv2 select:focus-visible,#oyv2 textarea:focus-visible,
+  #oyv2 .email-reveal:focus-visible,#oyv2 .bread-modes button:focus-visible {
+    outline-color:var(--oy-accent);
+  }
+  #oyv2 .skip:focus { background:var(--oy-surface);color:var(--oy-ink); }
+
+/* sss.css */
+#oyv2 .faq-page {
+    --faq-ink:var(--oy-ink);
+    --faq-muted:var(--oy-muted);
+    --faq-border:var(--oy-line);
+    --faq-soft:var(--oy-surface);
+    --faq-accent:var(--oy-accent);
+  }
+  #oyv2 .faq-brand-title,#oyv2 .faq-page .faq-title { color:var(--oy-ink); }
+  #oyv2 .faq-crumb,#oyv2 .faq-reviewed,#oyv2 .faq-note,
+  #oyv2 .faq-search [role=status] { color:var(--oy-muted); }
+  #oyv2 .faq-reviewed,#oyv2 .faq-note,#oyv2 .faq-examples,
+  #oyv2 .faq-answer,#oyv2 .faq-grid .faq-category { border-color:var(--faq-border); }
+  #oyv2 .faq-page .faq-category h2,#oyv2 .faq-page .faq-toc h2,
+  #oyv2 .faq-page .faq-related h2,#oyv2 .faq-page .faq-examples h2,
+  #oyv2 .faq-page .faq-answer h2 {
+    color:var(--faq-ink)!important;
+    -webkit-text-fill-color:var(--faq-ink)!important;
+  }
+  #oyv2 .faq-page .faq-answer p,#oyv2 .faq-examples p { color:var(--oy-secondary); }
+  #oyv2 .faq-page .faq-source { color:var(--faq-muted)!important; }
+  #oyv2 .faq-toc,#oyv2 .faq-grid .faq-category,#oyv2 .faq-toc.faq-toc-compact,
+  #oyv2 .faq-page .faq-secondary { background:var(--oy-field); }
+  #oyv2 .faq-page .faq-topic-link:hover,#oyv2 .faq-page summary:hover,
+  #oyv2 .faq-page .faq-secondary:hover,#oyv2 .faq-mode:hover { background:var(--oy-soft); }
+  #oyv2 .faq-search input {
+    background:var(--oy-field);border-color:var(--oy-border);color:var(--faq-ink);
+  }
+  #oyv2 .faq-progress,#oyv2 .faq-progress::-webkit-progress-bar { background:var(--oy-line); }
+  #oyv2 .faq-page .faq-primary {
+    background:var(--oy-accent-bg);border-color:var(--oy-border);color:var(--oy-button-ink);
+  }
+  #oyv2 .faq-page .faq-primary:hover {
+    background:var(--oy-accent-hover);border-color:var(--oy-accent);
+  }
+  #oyv2 .faq-page .faq-button,#oyv2 .faq-mode,#oyv2 .faq-toc.faq-toc-compact {
+    border-color:var(--oy-border);
+  }
+
+/* clinical-faq.css */
+#oyv2 .clinical-faq-feature {
+    background:#343f2e;border-color:#76856b;color:var(--oy-ink);
+  }
+  #oyv2 .clinical-faq-feature:hover { background:#414e38;border-color:#a2b290; }
+  #oyv2 .clinical-faq-feature:focus-visible { outline-color:var(--oy-accent); }
+  #oyv2 .clinical-faq-feature h3 { color:var(--oy-ink)!important; }
+  #oyv2 .clinical-faq-feature .clinical-faq-count,
+  #oyv2 .clinical-faq-feature .clinical-faq-description { color:var(--oy-secondary); }
+  #oyv2 .clinical-faq-action,#oyv2 .clinical-faq-arrow { color:var(--oy-accent); }
+  #oyv2 .clinical-faq-arrow { border-color:#89967e; }
+
+/* contact-form.css */
+#oyv2 #contact-form label,#oyv2 .verification-label,#oyv2 .contact-success p {
+    color:var(--oy-secondary);
+  }
+  #oyv2 #contact-form input,#oyv2 #contact-form textarea {
+    background:var(--oy-field);border-color:var(--oy-border);color:var(--oy-ink);
+  }
+  #oyv2 #contact-form input:focus,#oyv2 #contact-form textarea:focus {
+    border-color:var(--oy-accent);box-shadow:0 0 0 3px #b6c5a22b;
+  }
+  #oyv2 #contact-submit,#oyv2 .success-home {
+    background:var(--oy-accent-bg);color:var(--oy-button-ink);
+  }
+  #oyv2 #contact-submit:hover:not(:disabled),#oyv2 .success-home:hover {
+    background:var(--oy-accent-hover);
+  }
+  #oyv2 #contact-status[data-error=true] { color:var(--oy-error); }
+  #oyv2 .success-mark,#oyv2 #new-message {
+    color:var(--oy-ink);border-color:var(--oy-border);
+  }
+  #oyv2 #contact-email-reveal img {
+    filter:invert(.86) hue-rotate(180deg);
+    border-radius:3px;
+  }
+
+body.not-found a { color:#b6c5a2; }
