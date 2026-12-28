@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none';">
+<title>Özel arşiv</title>
+<style>
+:root{color-scheme:light dark;--bg:#f6f5f2;--paper:#fff;--text:#23201d;--muted:#6c6861;--line:#dfdcd6;--accent:#425d4b;--onaccent:#fff}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}main{max-width:780px;margin:0 auto;padding:56px 20px}header{display:flex;align-items:center;justify-content:space-between;margin-bottom:25px}h1{font:400 36px/1.15 Georgia,serif;margin:0 0 12px}h2{font:400 26px/1.25 Georgia,serif;margin:0 0 12px}p{margin:0 0 18px}a{color:var(--accent)}.panel,.plan{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px;margin:0 0 14px}.muted{color:var(--muted);font-size:14px}label{display:block;font-size:14px;font-weight:600;margin:12px 0 4px}input,textarea,button{font:inherit;border-radius:8px}input,textarea{width:100%;padding:11px;border:1px solid var(--line);background:var(--bg);color:var(--text)}textarea{height:150px;font-size:12px;word-break:break-all}button{background:var(--accent);color:var(--onaccent);border:0;padding:11px 17px;cursor:pointer;margin-top:14px}button:disabled{opacity:.5;cursor:wait}button.secondary{background:transparent;color:var(--text);border:1px solid var(--line);margin:0}#status{color:var(--muted);white-space:pre-wrap;margin-top:12px}#list{display:grid;gap:14px}.plan p{white-space:pre-wrap}.plan a{display:inline-block;margin:0 16px 8px 0}[hidden]{display:none!important}@media(prefers-color-scheme:dark){:root{--bg:#1b1c1a;--paper:#242623;--text:#f0eee9;--muted:#b6b9b1;--line:#454741;--accent:#9fc4aa;--onaccent:#17231b}}@media(max-width:500px){main{padding:30px 15px}.panel,.plan{padding:19px}}
+</style>
+</head>
+<body>
+<main>
+<header><div><h1>Özel arşiv</h1><p class="muted">Kişisel erişim</p></div><button id="lock" class="secondary" hidden>Kilitle</button></header>
+<section class="panel" id="loading"><p>Arşiv yükleniyor…</p></section>
+<section class="panel" id="setup" hidden>
+<h2>İlk kurulum</h2>
+<p>Yeni ve yalnızca bu arşivde kullanacağınız güçlü bir parola oluşturun. Parola cihazınızda kalır ve hiçbir yere gönderilmez.</p>
+<form id="setupForm"><label for="newPass">Yeni parola (en az 16 karakter)</label><input id="newPass" type="password" minlength="16" autocomplete="new-password" required><label for="confirmPass">Parolayı tekrar girin</label><input id="confirmPass" type="password" autocomplete="new-password" required><button id="generate" type="submit">Kurulum kodu oluştur</button></form>
+<div id="bundleBox" hidden><label for="bundle">Kurulum kodu</label><textarea id="bundle" readonly spellcheck="false"></textarea><button id="copy" type="button">Kodu kopyala</button><p class="muted">Bu kodu ChatGPT'deki ilgili konuşmaya gönderin. Kod parolanızı içermez; yalnızca açık anahtar ve parolayla şifrelenmiş özel anahtar içerir. Kurulum tamamlandıktan sonra bu sayfayı yenileyin.</p></div>
+</section>
+<section class="panel" id="login" hidden>
+<h2>Arşivi aç</h2><form id="unlockForm"><label for="password">Parola</label><input id="password" type="password" autocomplete="current-password" required><button id="unlock" type="submit">Aç</button></form>
+<p class="muted" style="margin-top:14px">Arşiv tarayıcınızda çözülür. Parolanız sunucuya gönderilmez.</p></section>
+<div id="list" hidden></div><p id="status" role="status" aria-live="polite"></p>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id), te=new TextEncoder(), td=new TextDecoder(), iterations=600000;
+const b64=x=>btoa(String.fromCharCode(...new Uint8Array(x)));
+const unb64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const random=n=>crypto.getRandomValues(new Uint8Array(n));
+let vault=null;
+function status(t){el('status').textContent=t}
+function show(id){for(const name of ['loading','setup','login','list'])el(name).hidden=name!==id}
+async function passwordKey(p,salt){const raw=await crypto.subtle.importKey('raw',te.encode(p),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations,hash:'SHA-256'},raw,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
+async function readJSON(path){const r=await fetch(path,{cache:'no-store',credentials:'omit'});if(r.status===404)return null;if(!r.ok)throw Error('Bağlantı hatası');return r.json()}
+async function init(){try{if(!crypto.subtle)throw Error('HTTPS ve Web Crypto gerekir.');vault=await readJSON('./vault.json');if(vault===null){show('setup');return}if(vault.v!==1||vault.iterations!==iterations||!vault.publicKey||!vault.encryptedPrivateKey)throw Error('Arşiv yapılandırması geçersiz.');show('login')}catch(e){show('loading');el('loading').textContent='Arşiv açılamadı. Sayfayı daha sonra yeniden deneyin.';status(e.message)}}
+el('setupForm').addEventListener('submit',async e=>{e.preventDefault();const btn=el('generate'),p=el('newPass').value;if(p.length<16||p!==el('confirmPass').value){status('En az 16 karakterli, eşleşen parola girin.');return}btn.disabled=true;status('Anahtarlar cihazınızda oluşturuluyor…');try{const pair=await crypto.subtle.generateKey({name:'RSA-OAEP',modulusLength:3072,publicExponent:new Uint8Array([1,0,1]),hash:'SHA-256'},true,['encrypt','decrypt']);const spki=await crypto.subtle.exportKey('spki',pair.publicKey),pkcs8=await crypto.subtle.exportKey('pkcs8',pair.privateKey);const salt=random(16),iv=random(12),key=await passwordKey(p,salt);const cipher=await crypto.subtle.encrypt({name:'AES-GCM',iv},key,pkcs8);new Uint8Array(pkcs8).fill(0);el('bundle').value=JSON.stringify({v:1,iterations,publicKey:b64(spki),salt:b64(salt),iv:b64(iv),encryptedPrivateKey:b64(cipher)});el('bundleBox').hidden=false;el('setupForm').hidden=true;status('Kurulum kodu hazır. Parolanızı kaybetmeyin.')}catch(e){status('Anahtar oluşturulamadı. Tekrar deneyin.');btn.disabled=false}finally{el('newPass').value='';el('confirmPass').value=''}});
+el('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(el('bundle').value);status('Kurulum kodu kopyalandı.')}catch(e){el('bundle').select();status('Seçili kodu elle kopyalayın.')}});
+function addPlan(p){const art=document.createElement('article');art.className='plan';const h=document.createElement('h2');h.textContent=String(p.title||'Plan');art.append(h);const body=document.createElement('p');body.textContent=String(p.text||'');art.append(body);for(const link of (Array.isArray(p.links)?p.links:[])){try{const url=new URL(link.url);if(url.protocol!=='https:')continue;const a=document.createElement('a');a.href=url.href;a.target='_blank';a.rel='noopener noreferrer';a.textContent=String(link.label||'Bağlantı');art.append(a)}catch(e){}}el('list').append(art)}
+el('unlockForm').addEventListener('submit',async e=>{e.preventDefault();const btn=el('unlock');btn.disabled=true;status('Arşiv açılıyor…');let phase='key';try{const key=await passwordKey(el('password').value,unb64(vault.salt));const der=await crypto.subtle.decrypt({name:'AES-GCM',iv:unb64(vault.iv)},key,unb64(vault.encryptedPrivateKey));const priv=await crypto.subtle.importKey('pkcs8',der,{name:'RSA-OAEP',hash:'SHA-256'},false,['decrypt']);new Uint8Array(der).fill(0);phase='plans';const data=await readJSON('./plans.json');el('list').replaceChildren();for(const entry of (data?.entries||[])){const aesRaw=await crypto.subtle.decrypt({name:'RSA-OAEP'},priv,unb64(entry.key));const aes=await crypto.subtle.importKey('raw',aesRaw,'AES-GCM',false,['decrypt']);new Uint8Array(aesRaw).fill(0);const bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv:unb64(entry.iv)},aes,unb64(entry.ciphertext));addPlan(JSON.parse(td.decode(bytes)));new Uint8Array(bytes).fill(0)}if(!el('list').children.length)el('list').textContent='Henüz eklenmiş plan yok.';show('list');el('lock').hidden=false;status('')}catch(e){el('list').replaceChildren();status(phase==='key'?'Parola yanlış veya anahtar verisi bozuk.':'Plan verisi okunamadı. Lütfen daha sonra tekrar deneyin.')}finally{el('password').value='';btn.disabled=false}});
+function lock(){el('list').replaceChildren();el('lock').hidden=true;show('login');status('')}
+el('lock').addEventListener('click',lock);window.addEventListener('pagehide',()=>{if(vault)lock()});init();
+</script>
+</body>
+</html>
